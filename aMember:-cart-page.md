@@ -1,0 +1,1 @@
+This is the "manage your account" link. It goes to amember/ so you can update your amemberpro account info. The shopping cart in particular shows what items you are going to buy - like a webinar or a membership.
