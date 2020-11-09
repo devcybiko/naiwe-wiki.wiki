@@ -1,1 +1,5 @@
-Welcome to the naiwe-wiki wiki!
+# NAIWE Admin Wiki
+
+This site is a collection of HOW-TO and Problem Resolutions that can be used to run the NAIWE site as an Admin.
+
+The site is under construction. We will continue to add more content as needed to document how to administer NAIWE's backend.
