@@ -1,0 +1,3 @@
+Modified the date displayed to include month/day/year (F j, Y format) on the naiwe news feed. Fixes dates on both the left and right sides. To do this adjustment, from naiwe dashboard select sites. Then from the list of sites, find news.naiwe.com and select the dashboard tab below this name. Next, on the left side select the settings tab. This opens the general settings and six options down is "date format". Select the first option, F j, Y for month, day, year. Save changes and you are done.
+
+DH 07/19/20
