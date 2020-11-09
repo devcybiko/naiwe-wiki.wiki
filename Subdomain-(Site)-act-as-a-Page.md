@@ -1,0 +1,1 @@
+As with the news/blog, Currently there is no way to make a separate site operate as though it were a "page" (/wordsmatter) on the main site. All 'sites' must have a subdomain (wordsmatter.naiwe.com) and pages on that 'site' must be references from that site (wordsmatter.naiwe.com/howtoparticipate)
