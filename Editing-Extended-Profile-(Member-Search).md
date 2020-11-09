@@ -1,8 +1,6 @@
 > April: I made the edits, and it all looked good, until I deleted one item. Now the items are not listed in 3 columns, but in 1 big column. How do I fix this?
 
-Are you sure that we had 3-columns? Because when I looked at the code, there is nothing making it work in 3 columns. In fact, at one point, we wanted the items sorted - and I don't recall seeing three columns.
-
-Regardless, I spent time adding the code to implement 3-column display. AND, unlike most such implementations, it doesn't alphabetize horizontally (which I find maddening since most people scan top-to-bottom), I organized the data column-by-column. (a little humble-bragging on my part here).
+I spent time adding the code to implement 3-column display. AND, unlike most such implementations, it doesn't alphabetize horizontally (which I find maddening since most people scan top-to-bottom), I organized the data column-by-column. (a little humble-bragging on my part here).
 
 
 > April: Also, I would like to pull all of the fiction and nonfiction items and put them in a separate category because they could refer to editing or writing. How do I do this?
