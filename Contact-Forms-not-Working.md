@@ -1,0 +1,1 @@
+I had to disable the SMTP plugin. According to the logs - it stopped working August 27th. I had made the update August 18th. Not sure how this all transpired. 
