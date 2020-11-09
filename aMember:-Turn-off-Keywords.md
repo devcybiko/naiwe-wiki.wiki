@@ -1,0 +1,1 @@
+I was able to turn this off by going to the https://naiwe.com/amember/admin-setup/aff link and clicking on the "Affiliates" menu button. Then I clicked off the "Enable Kewords Support" checkbox.
