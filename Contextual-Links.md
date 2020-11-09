@@ -1,0 +1,1 @@
+it turns out it was a plugin "context related posts". I turned it off for the entire network
