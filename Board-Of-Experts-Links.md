@@ -1,0 +1,1 @@
+Removed people's names. Created 'anchors' equal the the person's name (all lower case) with spaces and special characters removed. EG: https://naiwe.com/about/board-of-experts/#gregsmith - this will go to the board of experts page and scroll directly to that individual's 'card.'
