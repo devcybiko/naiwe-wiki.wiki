@@ -1,0 +1,1 @@
+The User moved the "Portfolio" page to be a child of the "Professional Profile" page. When she did this, the Header Menu tried to display the menu accordingly (with the Profile link above the Portfolio link).  I went into her dashboard and moved the Portfolio page back as a child of the main page (that is, no parent page).
