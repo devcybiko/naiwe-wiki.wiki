@@ -1,0 +1,1 @@
+I modified the file `public_html/wp-includes/widgets.php` to modify function `wp_widget_rss_output()` to filter out messages with title including `/profile was updated` or changed `their profile picture/`
