@@ -18,7 +18,7 @@ And the other error: "key file..."
 
 I added the file "key.php" to ./application/configs/key.php
 
-``<?php return 'tRzm7wsQrHToWWkjznIJ2eGzfkGjCRiWnNWXpj4EsIegYd2iWW6Rg0IgwELpfun4aSJw1FCGYcLpRy';?>``
+``<?php return '...';?>``
 
 Which has quieted the second error.
 
