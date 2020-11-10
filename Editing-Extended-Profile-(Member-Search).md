@@ -40,3 +40,15 @@ Click "Add Field" to add the new Categories
 
 You'd use the same procedure as above: Edit/Add new fields in the Profile Fields page. Then edit the Form to show them.
 
+naiwe help
+
+Administratively, correcting this requires admin to begin from the my sites pull down menu and selecting network admin and users bringing you the users page. Staying on the left side menu bar, select profile fields under users. Once the profile fields page loads, select the professional tab (center of three tabs), and then scroll down until you see the experience box with associated labels. At the bottom of this box, select edit.
+
+## Developers Notes
+
+instructions:
+https://dontdream.it/bp-profile-search/form-templates/ 
+
+Modified `./themes/naiwe/buddypress/members/bps-form-naiwe.php` - our custom form template
+Modified `./plugins/buddypress/bp-templates/bp-legacy/css/buddypress.min.css` - added styling to handle 3 columns
+
