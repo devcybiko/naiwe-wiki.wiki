@@ -16,7 +16,7 @@ Here's a sample:
 function naiwediscount( $atts = array()) {
  // set up default parameters
     extract(shortcode_atts(array(
-     'discount' => '$10'
+     'discount' => '$10',
      'code' => 'NAIWEMEMBER'
     ), $atts));
 if ( is_user_logged_in() ) {
