@@ -16,10 +16,11 @@ Here's a sample:
 function naiwediscount( $atts = array()) {
  // set up default parameters
     extract(shortcode_atts(array(
+     'discount' => '$10'
      'code' => 'NAIWEMEMBER'
     ), $atts));
 if ( is_user_logged_in() ) {
-	return " (Members pay $10 with discount code $code)";
+	return " (Members pay $discount with discount code $code)";
 } else {
 //	return 'Welcome, visitor!';
 };
