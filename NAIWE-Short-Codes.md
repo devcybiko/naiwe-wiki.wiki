@@ -1,3 +1,9 @@
+## NAIWE Shortcodes
+
+1. `[naiwelink]` - insert a link to the SELZE page with special encoded key to allow MEMBER DISCOUNTS (appears for members only)
+1. `[naiwediscount code="discountcode"]` - insert a special reminder for EVENTBRITE discount codes (appears for members only). You can specify `code="discountcode"` with any EVENTBRITE code. Results in a message saying `(Members pay $10 with discount code $code)`
+1. `[membersonly text="members only text goes here"]` - Inserts the `text` but only if the person is logged in as a MEMBER
+
 ## Adding new shortcodes
 
 NAIWE Short Codes are defined in the file 
@@ -29,9 +35,3 @@ add_shortcode( 'naiwelink', 'naiwelink' );
 add_shortcode( 'naiwediscount', 'naiwediscount' );
 add_shortcode( 'membersonly', 'membersonly' );
 ```
-
-## NAIWE Shortcodes
-
-1. `[naiwelink]` - insert a link to the SELZE page with special encoded key to allow MEMBER DISCOUNTS (appears for members only)
-1. `[naiwediscount code="discountcode"]` - insert a special reminder for EVENTBRITE discount codes (appears for members only). You can specify `code="discountcode"` with any EVENTBRITE code. Results in a message saying `(Members pay $10 with discount code $code)`
-1. `[membersonly text="members only text goes here"]` - Inserts the `text` but only if the person is logged in as a MEMBER
