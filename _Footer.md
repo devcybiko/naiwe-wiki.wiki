@@ -1,2 +1,3 @@
-* [[Home]]
-* [NAIWE](https://naiwe.com)
+* [[WIKI Home]]
+* [NAIWE Home Page](https://naiwe.com)
+* [NAIWE's Monday.com page](https://agile-frontiers.monday.com/boards/311484189)
