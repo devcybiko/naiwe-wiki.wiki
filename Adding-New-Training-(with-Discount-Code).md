@@ -8,4 +8,4 @@ Create the new entry (like this example)
 
 Notice the shortcode: `[naiwediscount code="NAIWEMEMBER"]`
 
-You can put your new EVENTBRITE discount code in there.
+You can put your new EVENTBRITE discount code between the double-quotes.
