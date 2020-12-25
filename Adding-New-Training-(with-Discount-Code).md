@@ -14,4 +14,4 @@ The resulting output is:
 
 (Members pay $10 with discount code NAIWEMEMBER)
 
-* NOTE: If you want a more generic message for members only, try the `[membersonly text="text..."]` shortcode documented here: [NAIWE Shortcodes]
+* NOTE: If you want a more generic message for members only, try the `[membersonly text="text..."]` shortcode documented here: [[NAIWE Shortcodes]]
