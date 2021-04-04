@@ -6,6 +6,9 @@ In NAIWE Dashboard
 
 2. Select `Appearance -> Widgets`
 
+[[/images/add-advert-04.png|select text]]
+
+
 3. In the `Primary Sidebar` widget area, select the first `SiteOrigin Editor`
 
 [[/images/add-advert-01.png|select the widget]]
@@ -14,5 +17,10 @@ In NAIWE Dashboard
 
 [[/images/add-advert-02.png|select text]]
 
+5. Update the URL `href` to the product/service being advertised, and also the `src` to the image you uploaded in step 1. (NOTICE THERE ARE THREE ADS. BE SURE TO EDIT THE RIGHT ONE)
+
+[[/images/add-advert-00.png|select text]]
+[[/images/add-advert-05.png|select text]]
+[[/images/add-advert-06.png|select text]]
 
 
