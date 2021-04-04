@@ -4,4 +4,4 @@ Select `Appearance -> Widgets`
 
 In the `Primary Sidebar` widget area, select the first `SiteOrigin Editor`
 
-![[/images/add-advert-01.png|alt text]]
+[[/images/add-advert-01.png|ALT TEXT]]
