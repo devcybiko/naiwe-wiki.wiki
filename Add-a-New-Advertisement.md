@@ -19,13 +19,16 @@ In NAIWE Dashboard
 
 5. Update the URL `href` to the product/service being advertised, and also the `src` to the image you uploaded in step 1. (NOTICE THERE ARE THREE ADS. BE SURE TO EDIT THE RIGHT ONE)
 
-[[/images/add-advert-00.png|select text]]
-[[/images/add-advert-05.png|select text]]
-[[/images/add-advert-06.png|select text]]
+[[/images/add-advert-00.png|ad one]]
+[[/images/add-advert-05.png|add two]]
+[[/images/add-advert-06.png|add three]]
 
 6. REMEMBER TO SAVE WHEN YOU'RE DONE EDITING!
 
-[[/images/add-advert-07.png|select text]]
+[[/images/add-advert-07.png|save]]
 
 7. Done - be sure to go to the homepage and test the page: [NAIWE.COM](https://naiwe.com)
+
+[[/images/add-advert-08.png|test the ad]]
+
 
