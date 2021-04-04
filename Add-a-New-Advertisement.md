@@ -23,4 +23,9 @@ In NAIWE Dashboard
 [[/images/add-advert-05.png|select text]]
 [[/images/add-advert-06.png|select text]]
 
+6. REMEMBER TO SAVE WHEN YOU'RE DONE EDITING!
+
+[[/images/add-advert-07.png|select text]]
+
+7. Done - be sure to go to the homepage and test the page: [NAIWE.COM](https://naiwe.com)
 
