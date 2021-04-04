@@ -2,7 +2,7 @@ In NAIWE Dashboard
 
 Select `Media -> Add New` and upload a .jpg or .png of size width="298" height="250" and make note of the filename.
 
-[[/images/add-advert-00.png|upload the ad]]
+[[/images/add-advert-03.png|upload the ad]]
 
 Select `Appearance -> Widgets`
 
