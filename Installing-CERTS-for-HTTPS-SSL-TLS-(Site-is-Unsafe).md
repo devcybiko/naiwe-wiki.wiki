@@ -46,6 +46,7 @@ sectigo.com`
 7. Go to GoDaddy.com and go the the CPanel. Select Security -> SSL/TLS
 8. Find the area where the certs are shown:
 9. Click on the "Update Certificate" link for the correct domain
+![Godaddy - CPanel](https://github.com/devcybiko/naiwe-wiki/blob/main/Screen%20Shot%202021-08-24%20at%202.13.39%20AM.png)
 10. Drop the CRT code in the textarea and the Private Key (step 1, above) and submit (don't worry about the "combo" cert)
 11. For 'naiwe.com' also click on "Autofill by Domain" - you'll need to do this to make sure all the additional subdomains are authenticated
 
